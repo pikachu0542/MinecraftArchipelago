@@ -1,0 +1,5 @@
+{
+  "items": { "lock": [], "unlock": ["minecraft:respawn_anchor"] },
+  "blocks": { "lock": [], "unlock": ["minecraft:respawn_anchor"] },
+  "world": { "gamerules": {} }, "grants": { "packages": [] }
+}

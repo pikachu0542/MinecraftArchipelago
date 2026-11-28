@@ -1,0 +1,5 @@
+{
+  "items": { "lock": [], "unlock": [] },
+  "world":  { "gamerules": { "naturalRegeneration": "true" } },
+  "grants": { "packages": [] }
+}

@@ -1,0 +1,5 @@
+{
+  "items": { "lock": [], "unlock": ["minecraft:lodestone"] },
+  "blocks": { "lock": [], "unlock": ["minecraft:lodestone"] },
+  "world": { "gamerules": {} }, "grants": { "packages": [] }
+}
