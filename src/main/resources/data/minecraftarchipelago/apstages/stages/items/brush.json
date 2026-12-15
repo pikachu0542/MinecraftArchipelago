@@ -1,0 +1,8 @@
+{
+  "items": {
+    "lock": [],
+    "unlock": [ "minecraft:brush" ]
+  },
+  "world":  { "gamerules": {} },
+  "grants": { "packages": [] }
+}

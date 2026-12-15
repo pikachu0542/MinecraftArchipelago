@@ -42,6 +42,8 @@
     { "ap_item_id": 12016, "stage": "minecraftarchipelago:blocks/target" },
     { "ap_item_id": 12017, "stage": "minecraftarchipelago:items/tnt" },
     { "ap_item_id": 12018, "stage": "minecraftarchipelago:items/torch" },
+    { "ap_item_id": 12019, "stage": "minecraftarchipelago:items/brush"},
+    { "ap_item_id": 12020, "stage": "minecraftarchipelago:items/lead"},
     { "ap_item_id": 13000, "stage": "minecraftarchipelago:gamerules/no_drowning_damage" },
     { "ap_item_id": 13001, "stage": "minecraftarchipelago:gamerules/no_fire_damage" },
     { "ap_item_id": 13002, "stage": "minecraftarchipelago:gamerules/no_freeze_damage" },
